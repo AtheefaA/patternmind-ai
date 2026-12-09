@@ -477,50 +477,6 @@ Suggested checks:
 
 ---
 
-## 🗺️ Roadmap
-
-- [x] Authentication and profile management
-- [x] Interactive correlation heatmap and profile UI
-- [ ] CSV and Excel ingestion with validation
-- [ ] Automated cleaning and profiling
-- [ ] Clustering, anomaly detection, classification
-- [ ] SHAP explanations
-- [ ] Evidence-score ranking engine
-- [ ] Analysis history and side-by-side comparison
-- [ ] PDF and CSV report export
-- [ ] Deployment to Vercel, Render and Neon
-- [ ] Time-series support
-- [ ] Natural-language questions over a dataset
-- [ ] Shared workspaces for teams
-
-> Update the checkboxes to match your actual progress before publishing.
-
----
-
-## ⚠️ Limitations
-
-- Insights are **statistical evidence, not proof of causation**. A highly ranked correlation can still be spurious or confounded.
-- Automated cleaning makes assumptions (for example, how to treat missing values). Review the cleaning report before trusting results.
-- Model quality depends on dataset size and quality. Very small or heavily imbalanced datasets produce low-confidence insights, which the ranking will reflect.
-- Free-tier hosting limits file size, memory and compute time.
-
----
-
-## 🤝 Contributing
-
-Contributions, issues and ideas are welcome.
-
-1. Fork the repository
-2. Create a branch: `git checkout -b feature/your-feature`
-3. Commit with a clear message: `git commit -m "Add: your feature"`
-4. Push and open a pull request
-
-Please keep code formatted (`black` and `ruff` for Python, `prettier` for JavaScript) and add tests for new behaviour.
-
----
-
-
-
 ## 👩‍💻 Author
 
 **Atheefa A**
@@ -528,17 +484,3 @@ Please keep code formatted (`black` and `ruff` for Python, `prettier` for JavaSc
 - GitHub: [@AtheefaA](https://github.com/AtheefaA)
 
 ---
-
-## 🙏 Acknowledgements
-
-- Project guide and faculty of the Department of Computer Science & Engineering, Francis Xavier Engineering College
-- The open-source communities behind [FastAPI](https://fastapi.tiangolo.com), [React](https://react.dev), [Scikit-learn](https://scikit-learn.org), [SHAP](https://github.com/shap/shap), [NetworkX](https://networkx.org), [Plotly](https://plotly.com) and [Recharts](https://recharts.org)
-- Public datasets from the [UCI Machine Learning Repository](https://archive.ics.uci.edu)
-
----
-
-<div align="center">
-
-**If this project helped you, consider giving it a ⭐**
-
-</div>
