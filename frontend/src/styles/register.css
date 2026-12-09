@@ -1,0 +1,17 @@
+.rg-page{display:grid;grid-template-columns:1.1fr 1fr;min-height:100vh;background:#fff}
+.rg-visual{background:#eef0ff;padding:48px;display:flex;flex-direction:column;align-items:center;justify-content:center}
+.rg-visual h1{max-width:420px;text-align:center;font-size:34px}
+.rg-dots{width:100%;max-width:420px}
+.rg-dots circle{transition:transform .9s cubic-bezier(.3,1.4,.5,1),fill .6s}
+.rg-form{display:flex;flex-direction:column;justify-content:center;gap:14px;width:100%;max-width:420px;margin:auto;padding:24px}
+.rg-form progress{width:100%;accent-color:#d1367a}
+.rg-step{display:grid;gap:14px;animation:rg-in .4s ease-out}
+.rg-step label{display:grid;gap:4px}
+.rg-step input,.rg-step select{border:0;border-bottom:2px solid #c5c9e0;border-radius:0;padding:8px 0}
+.rg-step input:focus,.rg-step select:focus{border-bottom-color:#d1367a}
+.rg-actions{display:flex;gap:10px}
+.rg-actions .rg-main{flex:1;background:#171a33;color:#fff;border-radius:30px}
+.rg-form .rg-link{border:0;background:none;text-decoration:underline}
+@keyframes rg-in{from{opacity:0;transform:translateX(30px)}}
+@media(max-width:700px){.rg-page{grid-template-columns:1fr}.rg-visual{padding:20px}.rg-dots{max-width:220px}}
+@media(prefers-reduced-motion:reduce){.rg-dots circle{transition:none}.rg-step{animation:none}}

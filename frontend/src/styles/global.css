@@ -1,0 +1,6 @@
+*{box-sizing:border-box}
+body{margin:0;font:15px/1.5 "Segoe UI",system-ui,sans-serif;background:#f5f6fb;color:#171a33}
+h1,h2{line-height:1.2}
+button,input,select{font:inherit;padding:8px 14px;border:1px solid #c5c9e0;border-radius:6px;background:#fff;color:inherit}
+button{cursor:pointer}
+[role=alert]{color:#a3154f}

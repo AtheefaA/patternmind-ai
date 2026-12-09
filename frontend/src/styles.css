@@ -1,0 +1,8 @@
+.auth-page{display:grid;grid-template-columns:1fr 1fr;min-height:100vh}
+.auth-page section{background:#171a33;color:#fff;padding:12vh 8%}
+.auth-page h1{font-size:40px}
+.auth-page .auth{width:100%;margin:auto;align-content:center}
+.auth label{display:grid;gap:4px}
+select{font:inherit;padding:8px;border:1px solid #c5c9e0;border-radius:6px}
+[role=alert]{color:#a3154f}
+@media(max-width:700px){.auth-page{grid-template-columns:1fr}.auth-page section{padding:24px}}

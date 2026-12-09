@@ -1,0 +1,23 @@
+.layout{display:grid;grid-template-columns:250px 1fr;min-height:100vh}
+aside{background:#171a33;color:#fff;padding:20px;display:flex;flex-direction:column;gap:8px}
+aside button{text-align:left;overflow-wrap:anywhere}
+button.on{background:#3446c4;color:#fff}
+.upload{border:1px dashed #8d95d8;padding:12px;border-radius:6px}
+.upload input{width:100%;border:0;background:none;color:#fff;padding:6px 0}
+main{padding:24px;min-width:0}
+nav{display:flex;flex-wrap:wrap;gap:6px;margin:20px 0}
+dl{display:flex;flex-wrap:wrap;gap:32px;margin:0}
+dd{margin:0;font-size:26px;font-weight:600}
+.insights{list-style:none;padding:0}
+.insights li{display:flex;gap:20px;background:#fff;padding:16px;margin-top:10px;border-left:5px solid #3446c4}
+.score{font-size:38px;color:#3446c4;min-width:52px}
+.insights h3,.insights p{margin:0 0 6px}
+.insights label{display:inline-flex;gap:6px;margin-right:16px;align-items:center;font-size:13px}
+meter{width:70px}
+.scroll{overflow-x:auto;margin-top:12px}
+table{border-collapse:collapse;background:#fff}
+th,td{padding:10px 16px;border:1px solid #e0e3f0}
+.network{width:100%;max-width:520px}
+.network circle{fill:#fff;stroke:#171a33}
+.network text{text-anchor:middle;font-size:12px}
+@media(max-width:700px){.layout{grid-template-columns:1fr}}
