@@ -252,8 +252,8 @@ patternmind-ai/
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/AtheefaA/<your-repo-name>.git
-cd <your-repo-name>
+git clone https://github.com/AtheefaA/patternmind-ai.git
+cd https://github.com/AtheefaA/patternmind-ai
 ```
 
 ### 2. Set up the database
