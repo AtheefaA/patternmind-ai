@@ -6,6 +6,12 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3200&pause=900&color=8B5CF6&center=true&vCenter=true&width=720&lines=Upload+a+dataset.;Discover+hidden+patterns+automatically.;Rank+every+insight+by+evidence%2C+not+hype.;See+exactly+why+each+insight+was+surfaced." alt="Typing animation describing PatternMind AI"/>
 </a>
 
+<p>
+  <a href="https://patternmind-ai.netlify.app">
+    <img src="https://img.shields.io/badge/🚀_Live_demo-patternmind--ai.netlify.app-8B5CF6?style=for-the-badge&labelColor=0b1020" alt="Live demo: patternmind-ai.netlify.app"/>
+  </a>
+</p>
+
 ### An Explainable Multi-Dimensional Data Intelligence Framework<br/>for Automated Hidden Pattern Discovery and Predictive Decision Support
 
 <p>
@@ -23,13 +29,15 @@
   <img src="https://img.shields.io/github/stars/AtheefaA/patternmind-ai?style=flat-square&color=F472B6" alt="GitHub stars"/>
 </p>
 
-**[Features](#-features) · [Architecture](#%EF%B8%8F-architecture) · [Insight ranking](#%EF%B8%8F-explainable-insight-ranking) · [Getting started](#-getting-started) · [API](#-api-reference) · [Deployment](#%EF%B8%8F-deployment) · [Roadmap](#%EF%B8%8F-roadmap)**
+**[Live demo](https://patternmind-ai.netlify.app) · [Features](#-features) · [Architecture](#%EF%B8%8F-architecture) · [Insight ranking](#%EF%B8%8F-explainable-insight-ranking) · [Getting started](#-getting-started) · [API](#-api-reference) · [Deployment](#%EF%B8%8F-deployment) · [Roadmap](#%EF%B8%8F-roadmap)**
 
 </div>
 
 <br/>
 
 > **Upload a dataset. PatternMind cleans it, mines it for hidden patterns, and ranks every insight by how much you should trust it, with the evidence shown.**
+>
+> 🌐 **Try it now:** [patternmind-ai.netlify.app](https://patternmind-ai.netlify.app)
 
 ---
 
@@ -143,7 +151,7 @@ It was built as a final-year **B.E. Computer Science & Engineering** project.
 
 ```mermaid
 flowchart LR
-    U([👤 User]) --> FE[⚛️ React frontend<br/>Vercel]
+    U([👤 User]) --> FE[⚛️ React frontend<br/>Netlify]
     FE -- REST + JWT --> API[⚡ FastAPI backend<br/>Render]
     API --> DB[(🐘 PostgreSQL<br/>Neon)]
     API --> FS[(📁 Uploaded files)]
@@ -268,7 +276,7 @@ A strong correlation found in 30 rows, which disappears when you resample, shoul
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=react,js,html,css,python,fastapi,postgres,sklearn,vercel&theme=dark" alt="Tech stack icons"/>
+<img src="https://skillicons.dev/icons?i=react,js,html,css,python,fastapi,postgres,sklearn,netlify&theme=dark" alt="Tech stack icons"/>
 
 </div>
 
@@ -280,7 +288,7 @@ A strong correlation found in 30 rows, which disappears when you resample, shoul
 | **Data and ML** | Pandas, NumPy, Scikit-learn |
 | **Explainability** | SHAP |
 | **Graph analysis** | NetworkX |
-| **Hosting (free tier)** | Vercel (frontend), Render (backend), Neon (PostgreSQL) |
+| **Hosting (free tier)** | Netlify (frontend), Render (backend), Neon (PostgreSQL) |
 
 ---
 
@@ -410,6 +418,8 @@ npm run dev
 Open the URL printed in the terminal (for Vite this is usually `http://localhost:5173`).
 
 ### 5️⃣ Try it
+
+> Don't want to install anything? Use the hosted version at **[patternmind-ai.netlify.app](https://patternmind-ai.netlify.app)**.
 
 1. Register an account and log in.
 2. Upload a CSV (any tabular dataset works; the [UCI repository](https://archive.ics.uci.edu) has good ones).
@@ -556,7 +566,7 @@ Designed to run entirely within free-tier limits.
 
 | Part | Service | Notes |
 | :-- | :-- | :-- |
-| Frontend | ![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white) | Set `VITE_API_URL` to your Render URL |
+| Frontend | ![Netlify](https://img.shields.io/badge/Netlify-00C7B7?style=flat-square&logo=netlify&logoColor=white) | Live at [patternmind-ai.netlify.app](https://patternmind-ai.netlify.app). Set `VITE_API_URL` to your Render URL |
 | Backend | ![Render](https://img.shields.io/badge/Render-46E3B7?style=flat-square&logo=render&logoColor=0b1020) | Build: `pip install -r requirements.txt` · Start: `uvicorn app.main:app --host 0.0.0.0 --port $PORT` |
 | Database | ![Neon](https://img.shields.io/badge/Neon-00E599?style=flat-square&logoColor=0b1020) | Copy the connection string into `DATABASE_URL` (include `sslmode=require`) |
 
@@ -564,8 +574,11 @@ Designed to run entirely within free-tier limits.
 
 1. **Neon:** create a project and copy the connection string.
 2. **Render:** create a Web Service from the `backend/` folder, add the environment variables listed above, and deploy.
-3. **Vercel:** import the repo, set the root directory to `frontend/`, add `VITE_API_URL`, and deploy.
-4. Add your Vercel URL to `ALLOWED_ORIGINS` on Render and redeploy the backend.
+3. **Netlify:** import the repo and set base directory `frontend`, build command `npm run build`, publish directory `frontend/dist`. Add `VITE_API_URL` under environment variables and deploy.
+4. Add `https://patternmind-ai.netlify.app` to `ALLOWED_ORIGINS` on Render and redeploy the backend.
+
+> [!NOTE]
+> If you use React Router, add a file `frontend/public/_redirects` containing `/*  /index.html  200` so refreshing a page like `/profile` on Netlify doesn't return a 404.
 
 > [!TIP]
 > **Free-tier notes**
