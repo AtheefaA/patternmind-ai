@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="120" viewBox="0 0 1200 120" role="img" aria-label="Decorative footer wave">
+  <defs>
+    <linearGradient id="w" x1="0" x2="1">
+      <stop offset="0" stop-color="#22d3ee"/><stop offset=".5" stop-color="#8b5cf6"/><stop offset="1" stop-color="#f472b6"/>
+    </linearGradient>
+  </defs>
+  <path fill="url(#w)" opacity=".25">
+    <animate attributeName="d" dur="9s" repeatCount="indefinite"
+      values="M0 70 C200 40 400 100 600 70 S1000 40 1200 70 V120 H0Z;
+              M0 60 C200 95 400 45 600 75 S1000 95 1200 60 V120 H0Z;
+              M0 70 C200 40 400 100 600 70 S1000 40 1200 70 V120 H0Z"/>
+  </path>
+  <path fill="url(#w)" opacity=".55">
+    <animate attributeName="d" dur="7s" repeatCount="indefinite"
+      values="M0 90 C250 70 450 110 700 88 S1050 72 1200 92 V120 H0Z;
+              M0 85 C250 105 450 70 700 95 S1050 108 1200 84 V120 H0Z;
+              M0 90 C250 70 450 110 700 88 S1050 72 1200 92 V120 H0Z"/>
+  </path>
+</svg>

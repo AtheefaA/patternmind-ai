@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="Analysis pipeline: clean and profile, mine patterns, explain, rank insights">
+  <defs>
+    <linearGradient id="beam" gradientUnits="userSpaceOnUse" x1="150" y1="0" x2="1050" y2="0">
+      <stop offset="0" stop-color="#22d3ee"/>
+      <stop offset=".35" stop-color="#8b5cf6"/>
+      <stop offset=".7" stop-color="#10b981"/>
+      <stop offset="1" stop-color="#f472b6"/>
+    </linearGradient>
+  </defs>
+  <style>
+    .sans { font-family: 'Segoe UI', -apple-system, Helvetica, Arial, sans-serif; }
+    .track { stroke: #94a3b8; stroke-opacity: .25; stroke-width: 4; }
+    .fill { stroke: url(#beam); stroke-width: 4; stroke-linecap: round; stroke-dasharray: 900; animation: grow 8s linear infinite; }
+    @keyframes grow { 0% { stroke-dashoffset: 900; } 70%, 90% { stroke-dashoffset: 0; } 100% { stroke-dashoffset: 900; opacity: 0; } }
+    .card { animation: lit 8s ease-in-out infinite both; }
+    @keyframes lit { 0%, 100% { opacity: .55; } 8%, 85% { opacity: 1; } }
+    .ring { transform-box: fill-box; transform-origin: center; animation: ring 8s ease-out infinite both; }
+    @keyframes ring { 0% { transform: scale(1); opacity: 0; } 2% { opacity: .7; } 14% { transform: scale(1.9); opacity: 0; } 100% { opacity: 0; } }
+    .title { fill: #e2e8f0; font-size: 19px; font-weight: 700; }
+    .sub { fill: #94a3b8; font-size: 13.5px; }
+    .num { fill: #0b1020; font-size: 18px; font-weight: 800; }
+    .icon { fill: none; stroke: #0b1020; stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round; }
+  </style>
+
+  <rect width="1200" height="300" rx="22" fill="#0f172a"/>
+  <text x="48" y="48" class="sans" font-size="13" font-weight="600" letter-spacing="3" fill="#64748b">ANALYSIS PIPELINE</text>
+
+  <line class="track" x1="150" y1="118" x2="1050" y2="118"/>
+  <line class="fill" x1="150" y1="118" x2="1050" y2="118"/>
+
+  <!-- stage 1 -->
+  <g class="card sans" style="animation-delay:0s">
+    <circle class="ring" cx="150" cy="118" r="34" fill="none" stroke="#22d3ee" stroke-width="3" style="animation-delay:0s"/>
+    <circle cx="150" cy="118" r="34" fill="#22d3ee"/>
+    <path class="icon" d="M138 108h24M141 118h18M144 128h12"/>
+    <text x="150" y="192" text-anchor="middle" class="title">Clean &amp; profile</text>
+    <text x="150" y="216" text-anchor="middle" class="sub">types · missing values</text>
+    <text x="150" y="236" text-anchor="middle" class="sub">duplicates · outliers</text>
+  </g>
+
+  <!-- stage 2 -->
+  <g class="card sans" style="animation-delay:1.9s">
+    <circle class="ring" cx="450" cy="118" r="34" fill="none" stroke="#8b5cf6" stroke-width="3" style="animation-delay:1.9s"/>
+    <circle cx="450" cy="118" r="34" fill="#8b5cf6"/>
+    <circle cx="440" cy="110" r="5" fill="#0b1020"/><circle cx="460" cy="112" r="4" fill="#0b1020"/>
+    <circle cx="446" cy="128" r="4" fill="#0b1020"/><circle cx="462" cy="128" r="2.5" fill="#0b1020"/>
+    <text x="450" y="192" text-anchor="middle" class="title">Mine patterns</text>
+    <text x="450" y="216" text-anchor="middle" class="sub">clustering · anomalies</text>
+    <text x="450" y="236" text-anchor="middle" class="sub">classification · graphs</text>
+  </g>
+
+  <!-- stage 3 -->
+  <g class="card sans" style="animation-delay:3.8s">
+    <circle class="ring" cx="750" cy="118" r="34" fill="none" stroke="#10b981" stroke-width="3" style="animation-delay:3.8s"/>
+    <circle cx="750" cy="118" r="34" fill="#10b981"/>
+    <circle class="icon" cx="746" cy="114" r="9"/><path class="icon" d="M753 121l9 9"/>
+    <text x="750" y="192" text-anchor="middle" class="title">Explain</text>
+    <text x="750" y="216" text-anchor="middle" class="sub">SHAP contributions</text>
+    <text x="750" y="236" text-anchor="middle" class="sub">statistical tests</text>
+  </g>
+
+  <!-- stage 4 -->
+  <g class="card sans" style="animation-delay:5.7s">
+    <circle class="ring" cx="1050" cy="118" r="34" fill="none" stroke="#f472b6" stroke-width="3" style="animation-delay:5.7s"/>
+    <circle cx="1050" cy="118" r="34" fill="#f472b6"/>
+    <path class="icon" d="M1038 130v-8M1046 130v-14M1054 130v-20M1062 130v-26"/>
+    <text x="1050" y="192" text-anchor="middle" class="title">Rank insights</text>
+    <text x="1050" y="216" text-anchor="middle" class="sub">significance · consistency</text>
+    <text x="1050" y="236" text-anchor="middle" class="sub">confidence · impact</text>
+  </g>
+
+  <!-- travelling packet -->
+  <circle r="6" fill="#ffffff">
+    <animateMotion dur="8s" repeatCount="indefinite" path="M150 118 H1050" keyPoints="0;1;1" keyTimes="0;0.7;1" calcMode="linear"/>
+    <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.03;0.68;0.72;1" dur="8s" repeatCount="indefinite"/>
+  </circle>
+</svg>

@@ -1,0 +1,110 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="580" viewBox="0 0 1200 580" role="img" aria-label="Animated correlation heatmap of six machine features (illustrative values)">
+<style>
+.sans{font-family:'Segoe UI',-apple-system,Helvetica,Arial,sans-serif}
+.cell{transform-box:fill-box;transform-origin:center;animation:pop 9s cubic-bezier(.2,.8,.2,1) infinite both}
+@keyframes pop{0%{transform:scale(0);opacity:0}12%,90%{transform:scale(1);opacity:1}100%{transform:scale(0);opacity:0}}
+.cv{animation:fv 9s ease infinite both}
+@keyframes fv{0%,14%{opacity:0}20%,90%{opacity:1}100%{opacity:0}}
+.pin{animation:fv 9s ease infinite both;animation-delay:1.2s}
+</style>
+<rect width="1200" height="580" rx="22" fill="#0f172a"/>
+<g class="sans">
+<text x="48" y="50" font-size="13" font-weight="600" letter-spacing="3" fill="#64748b">CORRELATION HEATMAP · ILLUSTRATIVE</text>
+<text x="216" y="126.0" text-anchor="end" font-size="14" fill="#cbd5e1">Air temp</text>
+<text x="261.0" y="482" text-anchor="end" font-size="14" fill="#cbd5e1" transform="rotate(-45 261.0 482)">Air temp</text>
+<text x="216" y="188.0" text-anchor="end" font-size="14" fill="#cbd5e1">Process temp</text>
+<text x="323.0" y="482" text-anchor="end" font-size="14" fill="#cbd5e1" transform="rotate(-45 323.0 482)">Process temp</text>
+<text x="216" y="250.0" text-anchor="end" font-size="14" fill="#cbd5e1">Rot. speed</text>
+<text x="385.0" y="482" text-anchor="end" font-size="14" fill="#cbd5e1" transform="rotate(-45 385.0 482)">Rot. speed</text>
+<text x="216" y="312.0" text-anchor="end" font-size="14" fill="#cbd5e1">Torque</text>
+<text x="447.0" y="482" text-anchor="end" font-size="14" fill="#cbd5e1" transform="rotate(-45 447.0 482)">Torque</text>
+<text x="216" y="374.0" text-anchor="end" font-size="14" fill="#cbd5e1">Tool wear</text>
+<text x="509.0" y="482" text-anchor="end" font-size="14" fill="#cbd5e1" transform="rotate(-45 509.0 482)">Tool wear</text>
+<text x="216" y="436.0" text-anchor="end" font-size="14" fill="#cbd5e1">Failure</text>
+<text x="571.0" y="482" text-anchor="end" font-size="14" fill="#cbd5e1" transform="rotate(-45 571.0 482)">Failure</text>
+<rect class="cell" x="233" y="93" width="56" height="56" rx="8" fill="#f472b6" style="animation-delay:0.00s"/>
+<text class="cv" x="261.0" y="126.0" text-anchor="middle" font-size="13" font-weight="700" fill="#0b1020" style="animation-delay:0.00s">1.00</text>
+<rect class="cell" x="295" y="93" width="56" height="56" rx="8" fill="#da69a7" style="animation-delay:0.12s"/>
+<text class="cv" x="323.0" y="126.0" text-anchor="middle" font-size="13" font-weight="700" fill="#0b1020" style="animation-delay:0.12s">+0.88</text>
+<rect class="cell" x="357" y="93" width="56" height="56" rx="8" fill="#222a3d" style="animation-delay:0.24s"/>
+<text class="cv" x="385.0" y="126.0" text-anchor="middle" font-size="13" font-weight="700" fill="#e2e8f0" style="animation-delay:0.24s">+0.02</text>
+<rect class="cell" x="419" y="93" width="56" height="56" rx="8" fill="#1e2b3d" style="animation-delay:0.36s"/>
+<text class="cv" x="447.0" y="126.0" text-anchor="middle" font-size="13" font-weight="700" fill="#e2e8f0" style="animation-delay:0.36s">-0.01</text>
+<rect class="cell" x="481" y="93" width="56" height="56" rx="8" fill="#202a3c" style="animation-delay:0.48s"/>
+<text class="cv" x="509.0" y="126.0" text-anchor="middle" font-size="13" font-weight="700" fill="#e2e8f0" style="animation-delay:0.48s">+0.01</text>
+<rect class="cell" x="543" y="93" width="56" height="56" rx="8" fill="#2f2f45" style="animation-delay:0.60s"/>
+<text class="cv" x="571.0" y="126.0" text-anchor="middle" font-size="13" font-weight="700" fill="#e2e8f0" style="animation-delay:0.60s">+0.08</text>
+<rect class="cell" x="233" y="155" width="56" height="56" rx="8" fill="#da69a7" style="animation-delay:0.12s"/>
+<text class="cv" x="261.0" y="188.0" text-anchor="middle" font-size="13" font-weight="700" fill="#0b1020" style="animation-delay:0.12s">+0.88</text>
+<rect class="cell" x="295" y="155" width="56" height="56" rx="8" fill="#f472b6" style="animation-delay:0.24s"/>
+<text class="cv" x="323.0" y="188.0" text-anchor="middle" font-size="13" font-weight="700" fill="#0b1020" style="animation-delay:0.24s">1.00</text>
+<rect class="cell" x="357" y="155" width="56" height="56" rx="8" fill="#222a3d" style="animation-delay:0.36s"/>
+<text class="cv" x="385.0" y="188.0" text-anchor="middle" font-size="13" font-weight="700" fill="#e2e8f0" style="animation-delay:0.36s">+0.02</text>
+<rect class="cell" x="419" y="155" width="56" height="56" rx="8" fill="#1e2b3d" style="animation-delay:0.48s"/>
+<text class="cv" x="447.0" y="188.0" text-anchor="middle" font-size="13" font-weight="700" fill="#e2e8f0" style="animation-delay:0.48s">-0.01</text>
+<rect class="cell" x="481" y="155" width="56" height="56" rx="8" fill="#202a3c" style="animation-delay:0.60s"/>
+<text class="cv" x="509.0" y="188.0" text-anchor="middle" font-size="13" font-weight="700" fill="#e2e8f0" style="animation-delay:0.60s">+0.01</text>
+<rect class="cell" x="543" y="155" width="56" height="56" rx="8" fill="#272c40" style="animation-delay:0.72s"/>
+<text class="cv" x="571.0" y="188.0" text-anchor="middle" font-size="13" font-weight="700" fill="#e2e8f0" style="animation-delay:0.72s">+0.04</text>
+<rect class="cell" x="233" y="217" width="56" height="56" rx="8" fill="#222a3d" style="animation-delay:0.24s"/>
+<text class="cv" x="261.0" y="250.0" text-anchor="middle" font-size="13" font-weight="700" fill="#e2e8f0" style="animation-delay:0.24s">+0.02</text>
+<rect class="cell" x="295" y="217" width="56" height="56" rx="8" fill="#222a3d" style="animation-delay:0.36s"/>
+<text class="cv" x="323.0" y="250.0" text-anchor="middle" font-size="13" font-weight="700" fill="#e2e8f0" style="animation-delay:0.36s">+0.02</text>
+<rect class="cell" x="357" y="217" width="56" height="56" rx="8" fill="#f472b6" style="animation-delay:0.48s"/>
+<text class="cv" x="385.0" y="250.0" text-anchor="middle" font-size="13" font-weight="700" fill="#0b1020" style="animation-delay:0.48s">1.00</text>
+<rect class="cell" x="419" y="217" width="56" height="56" rx="8" fill="#22bfd9" style="animation-delay:0.60s"/>
+<text class="cv" x="447.0" y="250.0" text-anchor="middle" font-size="13" font-weight="700" fill="#0b1020" style="animation-delay:0.60s">-0.88</text>
+<rect class="cell" x="481" y="217" width="56" height="56" rx="8" fill="#1e293b" style="animation-delay:0.72s"/>
+<text class="cv" x="509.0" y="250.0" text-anchor="middle" font-size="13" font-weight="700" fill="#e2e8f0" style="animation-delay:0.72s">+0.00</text>
+<rect class="cell" x="543" y="217" width="56" height="56" rx="8" fill="#1e3042" style="animation-delay:0.84s"/>
+<text class="cv" x="571.0" y="250.0" text-anchor="middle" font-size="13" font-weight="700" fill="#e2e8f0" style="animation-delay:0.84s">-0.04</text>
+<rect class="cell" x="233" y="279" width="56" height="56" rx="8" fill="#1e2b3d" style="animation-delay:0.36s"/>
+<text class="cv" x="261.0" y="312.0" text-anchor="middle" font-size="13" font-weight="700" fill="#e2e8f0" style="animation-delay:0.36s">-0.01</text>
+<rect class="cell" x="295" y="279" width="56" height="56" rx="8" fill="#1e2b3d" style="animation-delay:0.48s"/>
+<text class="cv" x="323.0" y="312.0" text-anchor="middle" font-size="13" font-weight="700" fill="#e2e8f0" style="animation-delay:0.48s">-0.01</text>
+<rect class="cell" x="357" y="279" width="56" height="56" rx="8" fill="#22bfd9" style="animation-delay:0.60s"/>
+<text class="cv" x="385.0" y="312.0" text-anchor="middle" font-size="13" font-weight="700" fill="#0b1020" style="animation-delay:0.60s">-0.88</text>
+<rect class="cell" x="419" y="279" width="56" height="56" rx="8" fill="#f472b6" style="animation-delay:0.72s"/>
+<text class="cv" x="447.0" y="312.0" text-anchor="middle" font-size="13" font-weight="700" fill="#0b1020" style="animation-delay:0.72s">1.00</text>
+<rect class="cell" x="481" y="279" width="56" height="56" rx="8" fill="#1e293b" style="animation-delay:0.84s"/>
+<text class="cv" x="509.0" y="312.0" text-anchor="middle" font-size="13" font-weight="700" fill="#e2e8f0" style="animation-delay:0.84s">-0.00</text>
+<rect class="cell" x="543" y="279" width="56" height="56" rx="8" fill="#473752" style="animation-delay:0.96s"/>
+<text class="cv" x="571.0" y="312.0" text-anchor="middle" font-size="13" font-weight="700" fill="#e2e8f0" style="animation-delay:0.96s">+0.19</text>
+<rect class="cell" x="233" y="341" width="56" height="56" rx="8" fill="#202a3c" style="animation-delay:0.48s"/>
+<text class="cv" x="261.0" y="374.0" text-anchor="middle" font-size="13" font-weight="700" fill="#e2e8f0" style="animation-delay:0.48s">+0.01</text>
+<rect class="cell" x="295" y="341" width="56" height="56" rx="8" fill="#202a3c" style="animation-delay:0.60s"/>
+<text class="cv" x="323.0" y="374.0" text-anchor="middle" font-size="13" font-weight="700" fill="#e2e8f0" style="animation-delay:0.60s">+0.01</text>
+<rect class="cell" x="357" y="341" width="56" height="56" rx="8" fill="#1e293b" style="animation-delay:0.72s"/>
+<text class="cv" x="385.0" y="374.0" text-anchor="middle" font-size="13" font-weight="700" fill="#e2e8f0" style="animation-delay:0.72s">+0.00</text>
+<rect class="cell" x="419" y="341" width="56" height="56" rx="8" fill="#1e293b" style="animation-delay:0.84s"/>
+<text class="cv" x="447.0" y="374.0" text-anchor="middle" font-size="13" font-weight="700" fill="#e2e8f0" style="animation-delay:0.84s">-0.00</text>
+<rect class="cell" x="481" y="341" width="56" height="56" rx="8" fill="#f472b6" style="animation-delay:0.96s"/>
+<text class="cv" x="509.0" y="374.0" text-anchor="middle" font-size="13" font-weight="700" fill="#0b1020" style="animation-delay:0.96s">1.00</text>
+<rect class="cell" x="543" y="341" width="56" height="56" rx="8" fill="#363149" style="animation-delay:1.08s"/>
+<text class="cv" x="571.0" y="374.0" text-anchor="middle" font-size="13" font-weight="700" fill="#e2e8f0" style="animation-delay:1.08s">+0.11</text>
+<rect class="cell" x="233" y="403" width="56" height="56" rx="8" fill="#2f2f45" style="animation-delay:0.60s"/>
+<text class="cv" x="261.0" y="436.0" text-anchor="middle" font-size="13" font-weight="700" fill="#e2e8f0" style="animation-delay:0.60s">+0.08</text>
+<rect class="cell" x="295" y="403" width="56" height="56" rx="8" fill="#272c40" style="animation-delay:0.72s"/>
+<text class="cv" x="323.0" y="436.0" text-anchor="middle" font-size="13" font-weight="700" fill="#e2e8f0" style="animation-delay:0.72s">+0.04</text>
+<rect class="cell" x="357" y="403" width="56" height="56" rx="8" fill="#1e3042" style="animation-delay:0.84s"/>
+<text class="cv" x="385.0" y="436.0" text-anchor="middle" font-size="13" font-weight="700" fill="#e2e8f0" style="animation-delay:0.84s">-0.04</text>
+<rect class="cell" x="419" y="403" width="56" height="56" rx="8" fill="#473752" style="animation-delay:0.96s"/>
+<text class="cv" x="447.0" y="436.0" text-anchor="middle" font-size="13" font-weight="700" fill="#e2e8f0" style="animation-delay:0.96s">+0.19</text>
+<rect class="cell" x="481" y="403" width="56" height="56" rx="8" fill="#363149" style="animation-delay:1.08s"/>
+<text class="cv" x="509.0" y="436.0" text-anchor="middle" font-size="13" font-weight="700" fill="#e2e8f0" style="animation-delay:1.08s">+0.11</text>
+<rect class="cell" x="543" y="403" width="56" height="56" rx="8" fill="#f472b6" style="animation-delay:1.20s"/>
+<text class="cv" x="571.0" y="436.0" text-anchor="middle" font-size="13" font-weight="700" fill="#0b1020" style="animation-delay:1.20s">1.00</text>
+<rect x="230" y="90" width="62" height="372" fill="#ffffff" fill-opacity=".06" rx="8">
+<animate attributeName="x" dur="9s" repeatCount="indefinite" values="230;230;354;416;354;230" keyTimes="0;.2;.4;.6;.8;1"/></rect>
+<rect x="230" y="90" width="372" height="62" fill="#ffffff" fill-opacity=".06" rx="8">
+<animate attributeName="y" dur="9s" repeatCount="indefinite" values="90;90;276;214;276;90" keyTimes="0;.2;.4;.6;.8;1"/></rect>
+<defs><linearGradient id="lg" x1="0" x2="1"><stop offset="0" stop-color="#22d3ee"/><stop offset=".5" stop-color="#1e293b"/><stop offset="1" stop-color="#f472b6"/></linearGradient></defs>
+<text x="650" y="110" font-size="14" fill="#94a3b8">Pearson r</text>
+<rect x="650" y="122" width="400" height="14" rx="7" fill="url(#lg)"/>
+<g font-size="12.5" fill="#94a3b8"><text x="650" y="156">−1</text><text x="850" y="156" text-anchor="middle">0</text><text x="1050" y="156" text-anchor="end">+1</text></g>
+<text x="650" y="210" font-size="13" font-weight="600" letter-spacing="2" fill="#64748b">TOP PAIRS BY |r|</text>
+<g class="pin" style="animation-delay:1.40s"><text x="650" y="255" font-size="15" fill="#e2e8f0">Rot. speed × Torque</text><rect x="840" y="242" width="260" height="16" rx="8" fill="#1e293b"/><rect x="840" y="242" width="229" height="16" rx="8" fill="#22d3ee"/><text x="1112" y="255" font-size="14" font-weight="700" fill="#e2e8f0">-0.88</text></g>
+<g class="pin" style="animation-delay:1.65s"><text x="650" y="303" font-size="15" fill="#e2e8f0">Air × Process temp</text><rect x="840" y="290" width="260" height="16" rx="8" fill="#1e293b"/><rect x="840" y="290" width="229" height="16" rx="8" fill="#f472b6"/><text x="1112" y="303" font-size="14" font-weight="700" fill="#e2e8f0">+0.88</text></g>
+<g class="pin" style="animation-delay:1.90s"><text x="650" y="351" font-size="15" fill="#e2e8f0">Torque × Failure</text><rect x="840" y="338" width="260" height="16" rx="8" fill="#1e293b"/><rect x="840" y="338" width="49" height="16" rx="8" fill="#f472b6"/><text x="1112" y="351" font-size="14" font-weight="700" fill="#e2e8f0">+0.19</text></g>
+<g class="pin" style="animation-delay:2.15s"><text x="650" y="399" font-size="15" fill="#e2e8f0">Tool wear × Failure</text><rect x="840" y="386" width="260" height="16" rx="8" fill="#1e293b"/><rect x="840" y="386" width="29" height="16" rx="8" fill="#f472b6"/><text x="1112" y="399" font-size="14" font-weight="700" fill="#e2e8f0">+0.11</text></g>
+</g></svg>

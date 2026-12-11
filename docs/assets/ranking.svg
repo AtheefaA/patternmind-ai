@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="400" viewBox="0 0 1200 400" role="img" aria-label="Ranking comparison: sorting by raw effect size puts a fragile 30-row correlation first; sorting by evidence score moves it to last">
+  <style>
+    .sans { font-family: 'Segoe UI', -apple-system, Helvetica, Arial, sans-serif; }
+    .name { fill: #e2e8f0; font-size: 16px; font-weight: 600; }
+    .meta { fill: #94a3b8; font-size: 12.5px; }
+    .modeA { animation: a 10s ease-in-out infinite; }
+    .modeB { animation: b 10s ease-in-out infinite; }
+    @keyframes a { 0%, 40% { opacity: 1; } 48%, 92% { opacity: 0; } 100% { opacity: 1; } }
+    @keyframes b { 0%, 40% { opacity: 0; } 48%, 92% { opacity: 1; } 100% { opacity: 0; } }
+  </style>
+
+  <rect width="1200" height="400" rx="22" fill="#0f172a"/>
+
+  <g class="sans">
+    <text x="48" y="50" font-size="13" font-weight="600" letter-spacing="3" fill="#64748b">WHY NOT JUST SORT BY EFFECT SIZE?</text>
+    <g font-size="21" font-weight="700">
+      <text x="48" y="84" class="modeA" fill="#fbbf24">Sorted by raw effect size</text>
+      <text x="48" y="84" class="modeB" fill="#34d399">Sorted by evidence score</text>
+    </g>
+    <g font-size="13" fill="#94a3b8">
+      <text x="1152" y="84" text-anchor="end" class="modeA">the flashiest pattern wins, even when it is fragile</text>
+      <text x="1152" y="84" text-anchor="end" class="modeB">the robust pattern rises, the fragile one sinks</text>
+    </g>
+
+    <g transform="translate(48 116)">
+      <!-- rank numbers (fixed) -->
+      <g font-size="22" font-weight="800" fill="#334155">
+        <text x="0" y="34">#1</text><text x="0" y="98">#2</text><text x="0" y="162">#3</text><text x="0" y="226">#4</text>
+      </g>
+
+      <!-- Row: fragile correlation -->
+      <g>
+        <animateTransform attributeName="transform" type="translate" dur="10s" repeatCount="indefinite"
+          values="0 0;0 0;0 192;0 192;0 0" keyTimes="0;0.4;0.5;0.9;1" calcMode="spline"
+          keySplines=".4 0 .2 1;.4 0 .2 1;.4 0 .2 1;.4 0 .2 1"/>
+        <text x="60" y="22" class="name">Humidity ↔ sales</text>
+        <text x="60" y="42" class="meta">n = 30 · vanishes on resampling</text>
+        <rect x="340" y="12" width="640" height="26" rx="13" fill="#1e293b"/>
+        <rect x="340" y="12" height="26" rx="13" fill="#fbbf24">
+          <animate attributeName="width" dur="10s" repeatCount="indefinite" values="525;525;243;243;525" keyTimes="0;0.4;0.5;0.9;1"/>
+          <animate attributeName="fill" dur="10s" repeatCount="indefinite" values="#fbbf24;#fbbf24;#64748b;#64748b;#fbbf24" keyTimes="0;0.4;0.5;0.9;1"/>
+        </rect>
+        <text x="1000" y="31" font-size="15" font-weight="700" fill="#e2e8f0" class="modeA">0.82</text>
+        <text x="1000" y="31" font-size="15" font-weight="700" fill="#e2e8f0" class="modeB">0.38</text>
+      </g>
+
+      <!-- Row: tool wear -->
+      <g>
+        <animateTransform attributeName="transform" type="translate" dur="10s" repeatCount="indefinite"
+          values="0 64;0 64;0 0;0 0;0 64" keyTimes="0;0.4;0.5;0.9;1" calcMode="spline"
+          keySplines=".4 0 .2 1;.4 0 .2 1;.4 0 .2 1;.4 0 .2 1"/>
+        <text x="60" y="22" class="name">Tool wear → failure</text>
+        <text x="60" y="42" class="meta">n = 10,000 · holds in 93% of resamples</text>
+        <rect x="340" y="12" width="640" height="26" rx="13" fill="#1e293b"/>
+        <rect x="340" y="12" height="26" rx="13" fill="#8b5cf6">
+          <animate attributeName="width" dur="10s" repeatCount="indefinite" values="410;410;582;582;410" keyTimes="0;0.4;0.5;0.9;1"/>
+          <animate attributeName="fill" dur="10s" repeatCount="indefinite" values="#8b5cf6;#8b5cf6;#34d399;#34d399;#8b5cf6" keyTimes="0;0.4;0.5;0.9;1"/>
+        </rect>
+        <text x="1000" y="31" font-size="15" font-weight="700" fill="#e2e8f0" class="modeA">0.64</text>
+        <text x="1000" y="31" font-size="15" font-weight="700" fill="#e2e8f0" class="modeB">0.91</text>
+      </g>
+
+      <!-- Row: torque -->
+      <g>
+        <animateTransform attributeName="transform" type="translate" dur="10s" repeatCount="indefinite"
+          values="0 128;0 128;0 64;0 64;0 128" keyTimes="0;0.4;0.5;0.9;1" calcMode="spline"
+          keySplines=".4 0 .2 1;.4 0 .2 1;.4 0 .2 1;.4 0 .2 1"/>
+        <text x="60" y="22" class="name">Torque ↔ failure</text>
+        <text x="60" y="42" class="meta">n = 10,000 · stable across CV folds</text>
+        <rect x="340" y="12" width="640" height="26" rx="13" fill="#1e293b"/>
+        <rect x="340" y="12" height="26" rx="13" fill="#8b5cf6">
+          <animate attributeName="width" dur="10s" repeatCount="indefinite" values="371;371;506;506;371" keyTimes="0;0.4;0.5;0.9;1"/>
+          <animate attributeName="fill" dur="10s" repeatCount="indefinite" values="#8b5cf6;#8b5cf6;#22d3ee;#22d3ee;#8b5cf6" keyTimes="0;0.4;0.5;0.9;1"/>
+        </rect>
+        <text x="1000" y="31" font-size="15" font-weight="700" fill="#e2e8f0" class="modeA">0.58</text>
+        <text x="1000" y="31" font-size="15" font-weight="700" fill="#e2e8f0" class="modeB">0.79</text>
+      </g>
+
+      <!-- Row: anomaly cluster -->
+      <g>
+        <animateTransform attributeName="transform" type="translate" dur="10s" repeatCount="indefinite"
+          values="0 192;0 192;0 128;0 128;0 192" keyTimes="0;0.4;0.5;0.9;1" calcMode="spline"
+          keySplines=".4 0 .2 1;.4 0 .2 1;.4 0 .2 1;.4 0 .2 1"/>
+        <text x="60" y="22" class="name">Night-shift anomaly cluster</text>
+        <text x="60" y="42" class="meta">n = 412 · significant after BH correction</text>
+        <rect x="340" y="12" width="640" height="26" rx="13" fill="#1e293b"/>
+        <rect x="340" y="12" height="26" rx="13" fill="#8b5cf6">
+          <animate attributeName="width" dur="10s" repeatCount="indefinite" values="301;301;461;461;301" keyTimes="0;0.4;0.5;0.9;1"/>
+          <animate attributeName="fill" dur="10s" repeatCount="indefinite" values="#8b5cf6;#8b5cf6;#22d3ee;#22d3ee;#8b5cf6" keyTimes="0;0.4;0.5;0.9;1"/>
+        </rect>
+        <text x="1000" y="31" font-size="15" font-weight="700" fill="#e2e8f0" class="modeA">0.47</text>
+        <text x="1000" y="31" font-size="15" font-weight="700" fill="#e2e8f0" class="modeB">0.72</text>
+      </g>
+    </g>
+  </g>
+</svg>

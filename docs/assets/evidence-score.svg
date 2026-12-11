@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="460" viewBox="0 0 1200 460" role="img" aria-label="Evidence score breakdown for an example insight: significance 0.99, consistency 0.91, confidence 0.84, impact 0.88, evidence score 0.91">
+  <style>
+    .sans { font-family: 'Segoe UI', -apple-system, Helvetica, Arial, sans-serif; }
+    .lbl { fill: #e2e8f0; font-size: 16px; font-weight: 600; }
+    .muted { fill: #94a3b8; font-size: 13px; }
+    .val { fill: #e2e8f0; font-size: 15px; font-weight: 700; }
+    .bar { transform-box: fill-box; transform-origin: left center; animation: bar 9s cubic-bezier(.2,.8,.2,1) infinite both; }
+    @keyframes bar { 0% { transform: scaleX(0); } 14%, 92% { transform: scaleX(1); } 100% { transform: scaleX(0); } }
+    .fade { animation: fade 9s ease infinite both; }
+    @keyframes fade { 0%, 10% { opacity: 0; } 18%, 92% { opacity: 1; } 100% { opacity: 0; } }
+    .seg { fill: none; stroke-width: 22; animation: arc 9s ease-in-out infinite both; }
+    @keyframes arc { 0% { stroke-dasharray: 0 440; } 16%, 92% { stroke-dasharray: var(--len) 440; } 100% { stroke-dasharray: 0 440; } }
+    .stack { transform-box: fill-box; transform-origin: left center; animation: stack 9s cubic-bezier(.2,.8,.2,1) infinite both; }
+    @keyframes stack { 0%, 22% { transform: scaleX(0); } 34%, 92% { transform: scaleX(1); } 100% { transform: scaleX(0); } }
+    .total { animation: total 9s ease infinite both; }
+    @keyframes total { 0%, 36% { opacity: 0; transform: translateY(8px); } 44%, 92% { opacity: 1; transform: none; } 100% { opacity: 0; } }
+  </style>
+
+  <rect width="1200" height="460" rx="22" fill="#0f172a"/>
+
+  <g class="sans">
+    <text x="48" y="50" font-size="13" font-weight="600" letter-spacing="3" fill="#64748b">EVIDENCE SCORE · EXAMPLE INSIGHT ins_0142</text>
+    <text x="48" y="80" font-size="20" font-weight="700" fill="#e2e8f0">“Tool wear is the strongest driver of failure risk”</text>
+
+    <!-- sub-score bars -->
+    <g transform="translate(48 120)">
+      <text x="0" y="17" class="lbl">Significance</text><text x="0" y="36" class="muted">1 − p (BH-corrected)</text>
+      <rect x="190" y="6" width="420" height="22" rx="11" fill="#1e293b"/>
+      <rect class="bar" x="190" y="6" width="415.8" height="22" rx="11" fill="#22d3ee" style="animation-delay:0s"/>
+      <text x="630" y="23" class="val fade">0.99</text>
+
+      <g transform="translate(0 62)">
+        <text x="0" y="17" class="lbl">Consistency</text><text x="0" y="36" class="muted">bootstrap stability</text>
+        <rect x="190" y="6" width="420" height="22" rx="11" fill="#1e293b"/>
+        <rect class="bar" x="190" y="6" width="382.2" height="22" rx="11" fill="#8b5cf6" style="animation-delay:.15s"/>
+        <text x="630" y="23" class="val fade">0.91</text>
+      </g>
+      <g transform="translate(0 124)">
+        <text x="0" y="17" class="lbl">Confidence</text><text x="0" y="36" class="muted">CI lower bound</text>
+        <rect x="190" y="6" width="420" height="22" rx="11" fill="#1e293b"/>
+        <rect class="bar" x="190" y="6" width="352.8" height="22" rx="11" fill="#10b981" style="animation-delay:.3s"/>
+        <text x="630" y="23" class="val fade">0.84</text>
+      </g>
+      <g transform="translate(0 186)">
+        <text x="0" y="17" class="lbl">Impact</text><text x="0" y="36" class="muted">effect size / SHAP share</text>
+        <rect x="190" y="6" width="420" height="22" rx="11" fill="#1e293b"/>
+        <rect class="bar" x="190" y="6" width="369.6" height="22" rx="11" fill="#f472b6" style="animation-delay:.45s"/>
+        <text x="630" y="23" class="val fade">0.88</text>
+      </g>
+    </g>
+
+    <!-- weights donut -->
+    <g transform="translate(900 210)">
+      <circle r="70" fill="none" stroke="#1e293b" stroke-width="22"/>
+      <g transform="rotate(-90)">
+        <circle class="seg" r="70" stroke="#22d3ee" style="--len:130" stroke-dashoffset="0"/>
+        <circle class="seg" r="70" stroke="#8b5cf6" style="--len:108" stroke-dashoffset="-132"/>
+        <circle class="seg" r="70" stroke="#10b981" style="--len:86" stroke-dashoffset="-242"/>
+        <circle class="seg" r="70" stroke="#f472b6" style="--len:108" stroke-dashoffset="-330"/>
+      </g>
+      <text y="-4" text-anchor="middle" font-size="14" fill="#94a3b8">weights</text>
+      <text y="18" text-anchor="middle" font-size="16" font-weight="700" fill="#e2e8f0">Σ w = 1</text>
+      <g font-size="13.5" fill="#cbd5e1" class="fade">
+        <circle cx="120" cy="-60" r="5" fill="#22d3ee"/><text x="132" y="-55">w_s 0.30</text>
+        <circle cx="120" cy="-26" r="5" fill="#8b5cf6"/><text x="132" y="-21">w_c 0.25</text>
+        <circle cx="120" cy="8" r="5" fill="#10b981"/><text x="132" y="13">w_q 0.20</text>
+        <circle cx="120" cy="42" r="5" fill="#f472b6"/><text x="132" y="47">w_i 0.25</text>
+      </g>
+    </g>
+
+    <!-- weighted stack -->
+    <g transform="translate(48 392)">
+      <text x="0" y="-14" class="muted">Weighted contribution  (w · score)</text>
+      <rect x="0" y="0" width="880" height="30" rx="8" fill="#1e293b"/>
+      <g class="stack">
+        <rect x="0" y="0" width="261.4" height="30" fill="#22d3ee"/>
+        <rect x="261.4" y="0" width="200.2" height="30" fill="#8b5cf6"/>
+        <rect x="461.6" y="0" width="147.8" height="30" fill="#10b981"/>
+        <rect x="609.4" y="0" width="193.6" height="30" fill="#f472b6"/>
+      </g>
+      <g font-size="13" font-weight="700" fill="#0b1020" class="fade">
+        <text x="12" y="20">0.297</text><text x="273" y="20">0.228</text><text x="473" y="20">0.168</text><text x="621" y="20">0.220</text>
+      </g>
+      <g class="total">
+        <text x="912" y="14" font-size="13" fill="#94a3b8">EvidenceScore</text>
+        <text x="912" y="44" font-size="34" font-weight="800" fill="#f8fafc">0.91</text>
+      </g>
+    </g>
+  </g>
+</svg>
